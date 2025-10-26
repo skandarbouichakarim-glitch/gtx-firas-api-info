@@ -1,0 +1,11 @@
+{
+  "name": "gtx-info-api",
+  "version": "1.0.0",
+  "description": "GTX Info API",
+  "main": "api/info.js",
+  "scripts": {
+    "start": "node api/info.js"
+  },
+  "author": "FIRAS",
+  "license": "MIT"
+}
